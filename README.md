@@ -46,4 +46,4 @@ Chief of Staff, COO, Head of Operations and Director of Operations roles, remote
 
 ---
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/) · add your email here
+**Contact:** [LinkedIn](https://www.linkedin.com/in/ericchavanguane)
