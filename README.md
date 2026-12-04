@@ -2,7 +2,7 @@
 
 **Chief of Staff / Senior Operations Leader** · Johannesburg, South Africa · Remote-first (5 years)
 
-I build the operating systems that let founders step back from day-to-day execution. Nine years running a R1B+ portfolio across real estate, construction, e-commerce and cross-border investment taught me one thing: a business scales when decisions, handoffs and reporting live in systems, not in one person's head.
+I build the operating systems that let founders step back from day-to-day execution. Eight years inside a R1B+ group spanning real estate, construction and cross-border investment taught me one thing: a business scales when decisions, handoffs and reporting live in systems, not in one person's head.
 
 Currently Head of Operations at a B2B gaming merchandise agency, running 35+ concurrent client projects.
 
@@ -12,11 +12,11 @@ Currently Head of Operations at a B2B gaming merchandise agency, running 35+ con
 
 | Result | Context |
 |---|---|
-| **R250M+** profitability growth | Multi-sector portfolio, Zakhumzi Group (9 years) |
-| **$100M+** capital raise supported | Africa / US / UK / UAE investment structures |
+| **R250M+** profitability growth | Chief of Staff & Operations Director, Zakhumzi Group (8+ years) |
+| **$100M+** fundraising and M&A supported | Capital partners in the U.S., UK and UAE |
 | **95-98%** occupancy vs 86-88% market | Property operations |
-| **40%** faster delivery timelines | Construction programme management |
-| **0** voluntary turnover over 5 years | 40+ person team |
+| **15%** faster delivery than baseline | 20+ construction and real estate projects worth R400M+ |
+| **0** voluntary leadership turnover over 5 years | 6+ department heads |
 
 ## What's in my repositories
 
@@ -46,4 +46,4 @@ Chief of Staff, COO, Head of Operations and Director of Operations roles, remote
 
 ---
 
-**Website:** [ericchavy.github.io](https://ericchavy.github.io) · **Contact:** [LinkedIn](https://www.linkedin.com/in/ericchavanguane)
+**Website:** [ericchavy.github.io](https://ericchavy.github.io) · [CV](https://ericchavy.github.io/Eric-Chavanguane-CV.pdf) · **Contact:** [LinkedIn](https://www.linkedin.com/in/ericchavanguane)
