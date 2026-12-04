@@ -46,4 +46,4 @@ Chief of Staff, COO, Head of Operations and Director of Operations roles, remote
 
 ---
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/ericchavanguane)
+**Website:** [ericchavy.github.io](https://ericchavy.github.io) · **Contact:** [LinkedIn](https://www.linkedin.com/in/ericchavanguane)
